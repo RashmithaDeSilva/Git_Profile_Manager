@@ -1,0 +1,22 @@
+[package]
+name = "git-profile-manager"
+version = "0.1.0"
+edition = "2021"
+description = "A simple terminal app to manage and switch between Git profiles"
+license = "MIT"
+repository = "https://github.com/RashmithaDeSilva/Git_Profile_Manager"
+
+# Define the compiled CLI command name as `gitpm`
+[[bin]]
+name = "gitpm"
+path = "src/main.rs"
+
+[dependencies]
+# Zero external dependencies: uses only the Rust standard library
+# so it compiles fast, stays simple, and works cleanly anywhere.
+
+[profile.release]
+# Optimize the final release binary for small size and fast execution
+opt-level = "z"
+lto = true
+strip = true
